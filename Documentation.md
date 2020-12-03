@@ -50,4 +50,5 @@ Our chess game is a console application, coded in C++, that combines 3 main elem
 
 ## Instructions for the usage of our program
 
-There are two type of movement in the game. You can change them in __Settings__ tab
+There are two types of movement in the game. You can choose between the two types of movement in the __Settings__ tab. By default you can go around the board with the "W", "A", "S" and "D" keys. With the __Enter__ key you can take or move your pieces. If You have chosen to play by typing coordinates, You need to type coordinates with your keyboard. <br> <br>
+
