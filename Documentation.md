@@ -51,4 +51,8 @@ Our chess game is a console application, coded in C++, that combines 3 main elem
 ## Instructions for the usage of our program
 
 There are two types of movement in the game. You can choose between the two types of movement in the __Settings__ tab. By default you can go around the board with the "W", "A", "S" and "D" keys. With the __Enter__ key you can take or move your pieces. If You have chosen to play by typing coordinates, You need to type coordinates with your keyboard. <br> <br>
+The white pieces are written with capital letters and the black pieces are written with small letters. Every piece is represented by its first letter , with the knight being an exception. 
+
+## Conclusion 
+Chess is a game which develops the mind, as well as strategical and mathematical thinking. That's why chess is one of the hardest intellectual sports. A perfect artificial intelligence for the game doesn't exist, but if it existed a human wouldn't have been able to win a game. That's why Bill Gates said that "Life is not fear - get used to it".
 
