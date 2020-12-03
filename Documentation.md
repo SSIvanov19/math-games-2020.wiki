@@ -22,6 +22,32 @@ The steps that we carried out in the process :
 <li> Created our <a href = "https://github.com/SSIvanov19/math-games-2020">repository </a> in GitHub </li>
 <li> Developed the <a href = "https://github.com/SSIvanov19/math-games-2020/releases/tag/v.10"> game </a> </li>
 <li> Removed most of the bugs and did tests of our <a href = "https://github.com/SSIvanov19/math-games-2020/releases/tag/v.10"> game </a> </li>
-<li> Created the <a href = "https://github.com/SSIvanov19/math-games-2020/wiki/Documentation"> documentation </a> and the <a href = "
-
+<li> Created the <a href = "https://github.com/SSIvanov19/math-games-2020/wiki/Documentation"> documentation </a> and the <a href = "https://codingburgas-my.sharepoint.com/:p:/g/personal/shhristov19_codingburgas_bg/Ea1yEpa5M7tHspi9Wqn6OFwBZj1RJPCj2p6nXyU0SfmjWw?e=6tBu7E"> presentation </a> </li>
+<li> Made sure that we are ready to present our project </li>
 </ol>
+
+## Complexity of the project
+<strong> The level of complexity consists of these steps : 
+<ol>
+<li> Write precise and clear information , so that the person reading it understands it after only one reading </li>
+<li> Abillity to write complex algorithms in C++ </li>
+<li> Usage of the online platform GitHub </li>
+<li> Removal of the bugs and the mistakes in the project </li>
+<li> Abillity to make good documentation and presentation </li>
+<li> The addition of video animations in the presentation / Making the audio recording for the presentation </li>
+</ol>
+
+## Structure of the game 
+
+<p align="center">
+  <img src="https://i.imgur.com/BmZMXLt.png" />
+</p>
+
+## Realization 
+
+Our chess game is a console application, coded in C++, that combines 3 main elements - User Interface (UI), Storing The User Data and Data Manipulation.  
+<strong> The project consists of a main function , two header files and two .cpp files </strong>
+
+## Instructions for the usage of our program
+
+There are two type of movement in the game. You can change them in __Settings__ tab
