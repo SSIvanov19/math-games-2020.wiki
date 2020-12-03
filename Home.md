@@ -7,7 +7,7 @@ We, from team "Vavilon", made our own copy of the Chess game in vanilla C++. <br
 <li> Documentation </li>
 <ul>
 <li> <a href = "https://github.com/SSIvanov19/math-games-2020/wiki/Documentation"> Documentation about the Project </a> </li>
-<li> Presentation about the Project </li>
+<li><a href = "https://codingburgas-my.sharepoint.com/:p:/g/personal/shhristov19_codingburgas_bg/Ea1yEpa5M7tHspi9Wqn6OFwBZj1RJPCj2p6nXyU0SfmjWw?e=6tBu7E"> Presentation about the Project</a> </li>
 </ul>
 <li><a href = "https://github.com/SSIvanov19/math-games-2020/releases"> Downloads</a> </li>
 <li><a href = "https://github.com/SSIvanov19/math-games-2020/wiki/Installation"> Installation </a> </li>
